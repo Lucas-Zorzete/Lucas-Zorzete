@@ -7,7 +7,7 @@
 
 ## 🚀 About me
 
-- Atualmente curso Técnico em Informática — 3º ano do ensino médio
+- Atualmente curso Análise e Desenvolvimento de Sistemas - SPTech School
 - Crio sites responsivos, modernos e interativos
 - Faço todo o design no **Figma**, do layout até o protótipo
 - Desenvolvendo projetos em **HTML, CSS, JavaScript, Python, e PostgreSQL**
