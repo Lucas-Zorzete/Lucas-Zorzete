@@ -17,7 +17,7 @@
 ---
 
 - 🌐 [Portfólio LZReis](https://lzreis-portfolio.netlify.app/)
-- 📄 [Meu Currículo Técnico](https://drive.google.com/file/d/1QeSQjhRB_ExqEPrExPCULUz6l-SSgKGf/view?usp=sharing)
+- 📄 [Meu Currículo Técnico]([https://drive.google.com/file/d/1QeSQjhRB_ExqEPrExPCULUz6l-SSgKGf/view?usp=sharing](https://drive.google.com/file/d/1iz9sVyRDgcydvLJpRP6f2-dG2e1WdSZf/view?usp=sharing))
 
 ---
 
